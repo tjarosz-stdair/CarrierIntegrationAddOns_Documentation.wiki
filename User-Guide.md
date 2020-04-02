@@ -23,13 +23,13 @@ The exact method of launching the ESW depends on how your P21 administrator buil
 
 NOTE: The ESW will launch even if the header required fields are not complete. This will allow you to perform a quick search in Epic without intending to return anything to P21. However, if you were to try to return your cart from ESW to P21, without the header completed, P21 will throw numerous errors as it tries to add the items.
 
-![Figure 1](https://github.com/tjarosz-stdair/CarrierIntegrationAddOns/blob/master/Documentation/Images/Image_UserGuide_Figure01.png)
+![Figure 1](https://github.com/tjarosz-stdair/CarrierIntegrationAddOns_Documentation/blob/master/Documentation/Images/Image_UserGuide_Figure01.png)
 Figure 1: The Epic Search Button in the P21 Order Entry Header.
 
 # General Use
 The main ESW window has several key functional areas shown below:
 
-![Figure 2](https://github.com/tjarosz-stdair/CarrierIntegrationAddOns/blob/master/Documentation/Images/Image_UserGuide_Figure02.png)
+![Figure 2](https://github.com/tjarosz-stdair/CarrierIntegrationAddOns_Documentation/blob/master/Documentation/Images/Image_UserGuide_Figure02.png)
 Figure 2: The main Epic Search Window after executing a model search.
 
 1. Search by Model: Allows you to search Epic for a model number. You can enter a partial model number. To execute the search, click the search button or press the Enter key while the cursor is in the text box.
@@ -50,7 +50,7 @@ Figure 2: The main Epic Search Window after executing a model search.
 As shown in Figure 2, after entering a model number and executing the search, you should select an available sales package in the detail pane by checking the box next to the desired package. If no sales packages are returned, try making your model number more generic. For example, rather than searching for 24ABB324A0030000 (which will return 0 sales packages), you could remove the last 7 digits and search for 24ABB324A (which will return 8 sales packages). Conversely, if too many sales packages are returned, try making your model search a bit more specific. 
 After selecting a sales package, the detail pane will display the Bill of Materials (BOM) as shown below.
 
-![Figure 3](https://github.com/tjarosz-stdair/CarrierIntegrationAddOns/blob/master/Documentation/Images/Image_UserGuide_Figure03.png)
+![Figure 3](https://github.com/tjarosz-stdair/CarrierIntegrationAddOns_Documentation/blob/master/Documentation/Images/Image_UserGuide_Figure03.png)
 Figure 3: The main Epic Search Window after selecting a sales package. 
 
 1. Menu: The menu now shows available part application groups and defaults to the “Critical” group.
@@ -85,7 +85,7 @@ Figure 3: The main Epic Search Window after selecting a sales package.
 ## Searching by Serial Number
 To search by serial number, enter a serial number in the “Search by Serial Number” text box and click “Search” or press enter. If serial data is found in the Service Bench database, the model number will be displayed and a model search is automatically executed. In some cases, the registered model number will return multiple sales packages. You must select the sales package to view the BOM. In other cases, the registered model number will be too specific and return 0 sales packages. In that case, try to remove a few digits from the end of the populated model number and try to run the model search again. If you run subsequent model searches, you will be asked “Do you want to clear warranty information?” If you choose “Yes”, then the warranty information will be retained and each part added to your cart is tagged with the serial information. If you choose “No”, then the warranty information will be cleared and parts added to your cart will not be tagged with any serial data.
 
-![Figure 4](https://github.com/tjarosz-stdair/CarrierIntegrationAddOns/blob/master/Documentation/Images/Image_UserGuide_Figure04.png)
+![Figure 4](https://github.com/tjarosz-stdair/CarrierIntegrationAddOns_Documentation/blob/master/Documentation/Images/Image_UserGuide_Figure04.png)
 Figure 4: The main Epic Search Window after executing a Serial Number search.
 
 1. The Serial Search textbox. Enter your serial number and press enter or click “Search”.
@@ -97,13 +97,13 @@ There are multiple tabs available in the Warranty Info pane and they only appear
 1. Warranty Overview: Contains basic warranty information such as branch, shipped date, policy codes and descriptions, etc.
 2. Entitlements: Contains a detailed breakdown of the entitlements. Entitlements may be grouped by current homeowner, subsequent homeowner and default.
 
-![Figure 5](https://github.com/tjarosz-stdair/CarrierIntegrationAddOns/blob/master/Documentation/Images/Image_UserGuide_Figure05.png)
+![Figure 5](https://github.com/tjarosz-stdair/CarrierIntegrationAddOns_Documentation/blob/master/Documentation/Images/Image_UserGuide_Figure05.png)
 Figure 5: The Warranty Overview tab when viewing Warranty Info in the Detail Pane.
 
 ## Building a Cart
 When viewing parts in the detail pane, simply check the box next to the part to add it to your cart. The number of items in your cart will update in the Cart Toolbar.
 
-![Figure 6](https://github.com/tjarosz-stdair/CarrierIntegrationAddOns/blob/master/Documentation/Images/Image_UserGuide_Figure06.png)
+![Figure 6](https://github.com/tjarosz-stdair/CarrierIntegrationAddOns_Documentation/blob/master/Documentation/Images/Image_UserGuide_Figure06.png)
 Figure 6: The Detail Pane after selecting parts into the cart.
 
 1. Use the checkboxes to put parts into your cart.
@@ -119,7 +119,7 @@ You can click “Add Cart to P21” at any time to close the ESW. If your cart c
 ## Viewing Supersession History
 Supersession History (SH) can be viewed by clicking a “Y” value in the BOM “Hist?” column. Only one part in the SH can be selected at a time. If a part is already checked and you check a different part in the list, the original item will automatically be unchecked.
 
-![Figure 7](https://github.com/tjarosz-stdair/CarrierIntegrationAddOns/blob/master/Documentation/Images/Image_UserGuide_Figure07.png)
+![Figure 7](https://github.com/tjarosz-stdair/CarrierIntegrationAddOns_Documentation/blob/master/Documentation/Images/Image_UserGuide_Figure07.png)
 Figure 7: Viewing the part Supersession History.
 
 If you select a part in the BOM which meets one of the criteria below, and your administrator has enabled the “Part Suggestions” functionality, then the SH will automatically display with a pop-up warning if:
@@ -129,12 +129,12 @@ If you select a part in the BOM which meets one of the criteria below, and your 
 
 The Part Suggestions feature will not make any substitutions for you automatically. It will simply display the SH with a pop-up warning and allow you to change the selected part. If you have a valid business case for not following the suggestion, then you can ignore the suggestion and close the SH.
 
-![Figure 8](https://github.com/tjarosz-stdair/CarrierIntegrationAddOns/blob/master/Documentation/Images/Image_UserGuide_Figure08.png)
+![Figure 8](https://github.com/tjarosz-stdair/CarrierIntegrationAddOns_Documentation/blob/master/Documentation/Images/Image_UserGuide_Figure08.png)
 Figure 8: An example of a part suggestion where there is a newer part in stock.
 
 If you choose to substitute an item, when you return to the main BOM list, the original item will be checked and highlighted. You can view the substitution by clicking the “Y” in the “Hist?” column or viewing the cart.
 
-![Figure 9](https://github.com/tjarosz-stdair/CarrierIntegrationAddOns/blob/master/Documentation/Images/Image_UserGuide_Figure09.png)
+![Figure 9](https://github.com/tjarosz-stdair/CarrierIntegrationAddOns_Documentation/blob/master/Documentation/Images/Image_UserGuide_Figure09.png)
 Figure 9: The original BOM item is highlighted indicating a substitution in the cart.
 
 ## Recalling a Past Search
@@ -143,7 +143,7 @@ You can view and recall a past search by clicking on “Search History” on the
 You can narrow your history list by unchecking Models, Serial and Sales Packages from the bottom of the window.
 To recall a search, select the search action from the list and then click “Run Selected Action”. You can also double-click on the action to immediately recall it.
 
-![Figure 10](https://github.com/tjarosz-stdair/CarrierIntegrationAddOns/blob/master/Documentation/Images/Image_UserGuide_Figure10.png)
+![Figure 10](https://github.com/tjarosz-stdair/CarrierIntegrationAddOns_Documentation/blob/master/Documentation/Images/Image_UserGuide_Figure10.png)
 Figure 10: The Search History Window.
 
 ## Performing a Part Search
@@ -151,7 +151,7 @@ You can run a quick ad-hoc part search against the Epic database by clicking “
 
 NOTE: If you add a part to your cart from this search window, it will not be tagged with sales package, electrical or serial data.
 
-![Figure 11](https://github.com/tjarosz-stdair/CarrierIntegrationAddOns/blob/master/Documentation/Images/Image_UserGuide_Figure11.png)
+![Figure 11](https://github.com/tjarosz-stdair/CarrierIntegrationAddOns_Documentation/blob/master/Documentation/Images/Image_UserGuide_Figure11.png)
 Figure 11: The Part Search Window.
  
 Glossary
