@@ -1,1 +1,1 @@
-Welcome to the CarrierIntegrationAddOns_Documentation wiki!
+Click on this link for the Carrier Integration Add Ons [User Guide](./user-guide).
